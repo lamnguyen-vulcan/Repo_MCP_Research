@@ -1,0 +1,4 @@
+.DS_Store
+pkg/google_calendar/serviceaccountkey.json
+pkg/google_calendar/credentials.json
+.vscode
